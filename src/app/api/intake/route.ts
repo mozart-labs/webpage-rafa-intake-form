@@ -10,6 +10,8 @@ export async function POST(req: Request) {
 
   const required = [
     "firstName",
+    "dateOfBirth",
+    "age",
     "ageRange",
     "whatsappNumber",
     "email",
@@ -21,6 +23,16 @@ export async function POST(req: Request) {
     "timeAvailablePerWeek",
     "confidenceOutcome",
     "coachingBefore",
+    "biologicalSex",
+    "heightCm",
+    "bodyWeightKg",
+    "bigGoals",
+    "goalTimeline",
+    "whyImportant",
+    "stressLevel",
+    "currentDiet",
+    "foodAllergies",
+    "physicalConditions",
     "readiness",
     "termsAccepted",
   ];
